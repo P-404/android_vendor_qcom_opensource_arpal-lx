@@ -1063,6 +1063,7 @@ typedef enum {
     PAL_PARAM_ID_ULTRASOUND_SET_GAIN = 75,
     PAL_PARAM_ID_MIC_OCCLUSION_INFO = 76,
     PAL_PARAM_ID_NSLEVEL_CONTROL = 77,
+    PAL_PARAM_ID_LVACFS = 1001,
 } pal_param_id_type_t;
 
 /** HDMI/DP */
