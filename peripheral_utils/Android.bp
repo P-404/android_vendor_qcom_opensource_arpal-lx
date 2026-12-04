@@ -7,4 +7,5 @@ cc_library_headers {
 cc_library_shared {
     name: "libPeripheralStateUtils",
     vendor: true,
+    installable: false,
 }
